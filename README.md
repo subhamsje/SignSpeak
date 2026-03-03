@@ -17,7 +17,7 @@ All processing happens locally for maximum privacy and speed.
 
 ## 🚀 Live Demo
 
-👉 https://YOUR_USERNAME.github.io/SignSpeak/
+👉 https://subhamsje.github.io/SignSpeak/
 
 ---
 
